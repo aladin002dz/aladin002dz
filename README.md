@@ -3,7 +3,7 @@
 # Hi, I'm Mahfoudh Arous 👋
 ### Senior Full-Stack JavaScript/TypeScript Developer · Technical Educator & Mentor
 
-[Portfolio & contact](https://mahfoudh.dev/) · [LinkedIn](https://www.linkedin.com/in/mahfoudh-arous/) · [YouTube (French)](https://www.youtube.com/@mahfoudh_arous) · [YouTube (Arabic)](https://www.youtube.com/@%D9%88%D8%B1%D8%B4%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9_%D9%85%D8%B9_%D9%85%D8%AD%D9%81%D9%88%D8%B8)
+[Portfolio & contact](https://mahfoudh.dev/) · [LinkedIn](https://www.linkedin.com/in/mahfoudh-arous/) · [YouTube (French)](https://www.youtube.com/@mahfoudh-tech-fr) · [YouTube (Arabic)](https://www.youtube.com/@mahfoudh-tech-ar) · [YouTube (English)](https://www.youtube.com/@mahfoudh-tech-en)
 
 </div>
 
@@ -13,7 +13,7 @@
 
 I'm a senior full-stack developer with **8+ years of experience** building and maintaining web applications with **JavaScript and TypeScript**.
 
-I enjoy sharing what I learn in **French and Arabic** and helping developers grow through tutorials and mentorship.
+I enjoy sharing what I learn in **French, Arabic, and English** and helping developers grow through tutorials and mentorship.
 
 - **What I work with:** React and Next.js frontends, Node.js APIs, application architecture, and performance.
 - **My background:** Hands-on experience with Java and .NET / C# also shapes how I approach TypeScript and application design.
@@ -45,8 +45,10 @@ I enjoy sharing what I learn in **French and Arabic** and helping developers gro
 
 I create structured educational content and conduct 1-on-1 mentorship focusing on real-world coding standards, design patterns, and clean code:
 
-- 🇫🇷 **[YouTube (French)](https://www.youtube.com/@mahfoudh_arous):** Web development tutorials, JavaScript concepts, and modern frontend practices.
-- 🇩🇿 **[YouTube (Arabic - ورشة البرمجة)](https://www.youtube.com/@%D9%88%D8%B1%D8%B4%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9_%D9%85%D8%B9_%D9%85%D8%AD%D9%81%D9%88%D8%B8):** Practical programming workshops and project breakdowns.
+- 🇫🇷 **[YouTube (French)](https://www.youtube.com/@mahfoudh-tech-fr):** Web development tutorials, JavaScript concepts, and modern frontend practices.
+- 🇩🇿 **[YouTube (Arabic)](https://www.youtube.com/@mahfoudh-tech-ar):** Practical programming workshops and project breakdowns.
+
+- 🌍 **[YouTube (English)](https://www.youtube.com/@mahfoudh-tech-en):** Videos on AI, software development, and tech.
 
 ---
 
