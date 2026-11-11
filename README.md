@@ -5,6 +5,8 @@
 
 [Portfolio & contact](https://mahfoudh.dev/) · [LinkedIn](https://www.linkedin.com/in/mahfoudh-arous/) · [YouTube (French)](https://www.youtube.com/@mahfoudh-tech-fr) · [YouTube (Arabic)](https://www.youtube.com/@mahfoudh-tech-ar) · [YouTube (English)](https://www.youtube.com/@mahfoudh-tech-en)
 
+[![Support me on Ko-fi](https://img.shields.io/badge/Support_me_on_Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/mahfoudharous)
+
 </div>
 
 ---
