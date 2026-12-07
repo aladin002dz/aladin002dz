@@ -13,7 +13,7 @@
 
 ### 👨‍💻 About Me
 
-I'm a senior full-stack developer with **8+ years of experience** building and maintaining web applications with **JavaScript and TypeScript**.
+I'm a senior full-stack developer with **10+ years of experience** building and maintaining web applications with **JavaScript and TypeScript**.
 
 I enjoy sharing what I learn in **French, Arabic, and English** and helping developers grow through tutorials and mentorship.
 
